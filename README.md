@@ -1,4 +1,4 @@
-# Hi 👋 **I'm** **Shukurullayev** (vermino) **Elbek**
+# Hi **I'm** **Shukurullayev** (vermino) **Elbek**
 
 **Full Stack • Mobile • Cloud & DevOps Engineer**
 
@@ -8,7 +8,7 @@ I build scalable applications, cloud infrastructure, and automation tools. My fo
 
 **Backend**
 
-* PHP • Go • Python
+* PHP • Go • Python • Rust • Js
 
 **Frontend**
 
@@ -16,7 +16,7 @@ I build scalable applications, cloud infrastructure, and automation tools. My fo
 
 **Mobile**
 
-* Flutter • React Native
+* Flutter • React Native • Native • Swift • Kotlin
 
 **Cloud & DevOps**
 
